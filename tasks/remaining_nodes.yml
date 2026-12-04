@@ -43,7 +43,7 @@
     owner: root
     group: root
     mode: 0600
-  when: rke2_audit_policy_path | length > 0
+  when: rke2_audit_policy_path | default('', true) | length > 0
   notify: "Config file changed"
 
 - name: Copy Containerd Registry Configuration file
