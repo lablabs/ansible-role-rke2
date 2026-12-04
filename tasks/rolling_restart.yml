@@ -30,7 +30,7 @@
   notify: "Service (re)started"
   when: not rke2_reboot_node_after_upgrade
 
-- name: Reboot {{ rke2_node_name }} and wait for it to come back
+- name: Reboot and wait for the return of node {{ rke2_node_name }}
   ansible.builtin.reboot:
     reboot_timeout: "{{ rke2_reboot_timeout }}"
     msg: "Rebooting to complete RKE2 upgrade to {{ rke2_version }} (ansible-role-rke2)"
