@@ -175,6 +175,16 @@ argument_specs:
         default: true
         description: "Enable kube-vip leader election"
 
+      rke2_keepalived_router_id:
+        type: int
+        default: 11
+        description: "Keepalived virtual router id"
+
+      rke2_keepalived_pass:
+        type: str
+        default: "rke2servers"
+        description: "Keepalived virtual router password"
+
       rke2_additional_sans:
         type: list
         default: []
