@@ -665,7 +665,7 @@ A change of the server token is difficult. You can rotate the agent token at any
 
 The playbook can stop at the `Start RKE2 service on the rest of the nodes` task. It then fails at a `Wait for remaining nodes to be ready` task. The cause is usually a network restriction between the nodes.
 
-Check the [networking requirements](https://docs.rke2.io/install/requirements/#networking), including the inbound rules for the server nodes.
+Check the [networking requirements](https://docs.rke2.io/install/requirements#networking), including the inbound rules for the server nodes.
 
 ### Upgrade failed after an interruption
 

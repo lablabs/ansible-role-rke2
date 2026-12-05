@@ -3,13 +3,13 @@
 Feel free to:
 
 - [Create an issue](https://help.github.com/articles/creating-an-issue/)
-- [Make a pull request](https://services.github.com/on-demand/github-cli/open-pull-request-github) into the `main` branch
+- [Make a pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request) into the `main` branch
 
 Here is how you can help, a lot of steps are related to GitHub, not specifically my roles.
 
 ## 1. Create an issue
 
-When you see some issue or have an idea for improvement, [create an issue](https://github.com/lablabs/ansible-nexus_config/issues).
+When you see some issue or have an idea for improvement, [create an issue](https://github.com/lablabs/ansible-role-rke2/issues).
 
 ## 2. Fork the project
 
@@ -29,11 +29,11 @@ If you introduce any new variables, **you must also define them in the `meta/arg
 
 ## 6. Test the changes
 
-You can use Molecule for testing. Install [molecule](https://molecule.readthedocs.io/en/stable/) and run the test:
+You can use Molecule for testing. Install [molecule](https://ansible.readthedocs.io/projects/molecule/) and run the test:
 
 ```bash
 pip install molecule molecule-docker ansible-lint docker
-cd ansible-nexus_config
+cd ansible-role-rke2
 molecule test
 ```
 
